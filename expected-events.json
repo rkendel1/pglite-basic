@@ -1,0 +1,13 @@
+{
+  "event_sequence": [
+    { "event_type": "session.created", "required": true },
+    { "event_type": "compile.started", "required": true },
+    { "event_type": "dataplan.generated", "required": true },
+    { "event_type": "compile.complete", "required": true },
+    { "event_type": "database.starting", "required": true },
+    { "event_type": "database.ready", "required": true },
+    { "event_type": "crud.success", "required": true }
+  ],
+  "expects_healing": false,
+  "expects_failure": false
+}

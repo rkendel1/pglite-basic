@@ -1,0 +1,13 @@
+{
+  "system_type": "DatabaseApp",
+  "node_count": 1,
+  "expected_nodes": [
+    {
+      "role": "Database",
+      "runtime_backend": "Wasm"
+    }
+  ],
+  "edge_count": 0,
+  "has_data_plan": true,
+  "lifecycle_order": ["Database"]
+}
